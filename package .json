@@ -1,0 +1,12 @@
+{
+  "name": "w14-p03-prepare",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node run.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.11.0"
+  }
+}
